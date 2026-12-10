@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cthulhusovereignhold.github.io/burp-suite-professional-2026-cross-platform-jar-installer/sitemap.xml
